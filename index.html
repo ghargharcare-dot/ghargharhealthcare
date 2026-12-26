@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ghar Ghar Healthcare | IV Therapy, Physiotherapy &amp; Elderly Care at Home</title>
-  <meta name="description" content="Ghar Ghar Healthcare brings premium medical care to your home: IV therapy, physiotherapy, Panchakarma, online doctor consultation, elderly care and post-surgery care. Call or WhatsApp 9911140711." />
+  <meta name="description" content="Ghar Ghar Healthcare brings premium medical care to your home across Delhi and Delhi NCR: IV therapy, physiotherapy, Panchakarma, online doctor consultation, elderly care, post-surgery and maternal care. Call or WhatsApp 9911140711." />
   <meta name="theme-color" content="#0E3B30" />
   <meta property="og:title" content="Ghar Ghar Healthcare | Premium Healthcare at Home" />
   <meta property="og:description" content="IV therapy, physiotherapy, Panchakarma, online consultation, elderly and post-surgery care, delivered to your home." />
@@ -20,8 +20,15 @@
     "@type": "MedicalBusiness",
     "name": "Ghar Ghar Healthcare",
     "telephone": "+91-9911140711",
-    "description": "Home healthcare services: IV therapy, physiotherapy, Panchakarma, online doctor consultation, elderly care and post-surgery care.",
-    "areaServed": "IN"
+    "logo": "/images/logo.png",
+    "description": "Home healthcare services: IV therapy, physiotherapy, Panchakarma, online doctor consultation, elderly care, post-surgery care and maternal care.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Preet Vihar",
+      "addressRegion": "Delhi",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["Delhi", "Noida", "Greater Noida", "Ghaziabad", "Gurugram", "Faridabad"]
   }
   </script>
 </head>
@@ -31,13 +38,11 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Ghar Ghar Healthcare home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 3 3 13v16h26V13L16 3Z" fill="currentColor"/><path d="M14 14h4v4h4v4h-4v4h-4v-4h-4v-4h4z" fill="var(--marigold)"/></svg>
-        </span>
-        <span class="brand-text">Ghar Ghar <em>Healthcare</em></span>
+        <img class="brand-logo" src="/images/logo.png" alt="Ghar Ghar Healthcare" width="1040" height="440" />
       </a>
       <nav aria-label="Primary" class="nav">
         <a href="#services">Services</a>
+        <a href="#areas">Areas</a>
         <a href="#how">How it works</a>
         <a href="#why">Why us</a>
         <a href="#faq">FAQ</a>
@@ -54,7 +59,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy reveal">
-          <p class="eyebrow">Home healthcare, done properly</p>
+          <p class="eyebrow">Home healthcare across Delhi &amp; NCR</p>
           <h1>Hospital-grade care, <span class="accent-line">ghar ghar</span> tak.</h1>
           <p class="lead">Qualified nurses, physiotherapists, Ayurvedic therapists and doctors who come to your home, so your family can heal where they feel most at ease.</p>
           <div class="hero-actions">
@@ -83,8 +88,8 @@
     <!-- Service ribbon -->
     <div class="ribbon" aria-hidden="true">
       <div class="ribbon-track">
-        <span>IV Therapy</span><span>Physiotherapy</span><span>Panchakarma</span><span>Online Consultation</span><span>Elderly Care</span><span>Post-Surgery Care</span>
-        <span>IV Therapy</span><span>Physiotherapy</span><span>Panchakarma</span><span>Online Consultation</span><span>Elderly Care</span><span>Post-Surgery Care</span>
+        <span>IV Therapy</span><span>Physiotherapy</span><span>Panchakarma</span><span>Online Consultation</span><span>Elderly Care</span><span>Post-Surgery Care</span><span>Maternal Care</span>
+        <span>IV Therapy</span><span>Physiotherapy</span><span>Panchakarma</span><span>Online Consultation</span><span>Elderly Care</span><span>Post-Surgery Care</span><span>Maternal Care</span>
       </div>
     </div>
 
@@ -151,7 +156,44 @@
               <a class="service-link" href="https://wa.me/919911140711?text=I%20would%20like%20to%20book%20post-surgery%20care%20at%20home." target="_blank" rel="noopener">Arrange recovery care <span aria-hidden="true">&rarr;</span></a>
             </div>
           </article>
+
+          <article class="service-card service-feature service-feature-reverse reveal">
+            <img src="/images/maternal-care.png" alt="Nurse checking on a young mother holding her newborn baby at home" loading="lazy" />
+            <div class="service-body">
+              <h3>Maternal Care at Home</h3>
+              <p>Antenatal check-ups, postnatal nursing, newborn care, lactation support and recovery after delivery, so mother and baby can rest at home.</p>
+              <a class="service-link" href="https://wa.me/919911140711?text=I%20would%20like%20to%20book%20maternal%20care%20at%20home." target="_blank" rel="noopener">Book maternal care <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <!-- Service areas -->
+    <section class="section section-tint" id="areas" aria-labelledby="areas-title">
+      <div class="container areas-grid">
+        <div class="areas-intro reveal">
+          <p class="eyebrow">Where we serve</p>
+          <h2 id="areas-title">Available across Delhi and Delhi NCR.</h2>
+          <p class="section-sub">Our care team is based in Preet Vihar, Delhi, and sends professionals to homes all over the capital region.</p>
+          <address class="address-card">
+            <span class="contact-label">Our office</span>
+            <span class="address-line">Preet Vihar, Delhi, India</span>
+            <a href="tel:+919911140711">+91 99111 40711</a>
+          </address>
+        </div>
+        <ul class="areas-list reveal" aria-label="Service areas">
+          <li>East Delhi</li>
+          <li>South Delhi</li>
+          <li>North Delhi</li>
+          <li>West Delhi</li>
+          <li>Central Delhi</li>
+          <li>Noida</li>
+          <li>Greater Noida</li>
+          <li>Ghaziabad</li>
+          <li>Gurugram</li>
+          <li>Faridabad</li>
+        </ul>
       </div>
     </section>
 
@@ -250,6 +292,7 @@
               <option>Online Doctor Consultation</option>
               <option>Elderly Care</option>
               <option>Post-Surgery Care at Home</option>
+              <option>Maternal Care at Home</option>
             </select>
           </div>
           <div class="field">
@@ -309,8 +352,8 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <p class="brand-text footer-brand">Ghar Ghar <em>Healthcare</em></p>
-        <p class="footer-note">Premium healthcare services at home.</p>
+        <img class="footer-logo" src="/images/logo.png" alt="Ghar Ghar Healthcare" width="1040" height="440" loading="lazy" />
+        <p class="footer-note">Premium healthcare at home across Delhi &amp; NCR.</p>
       </div>
       <ul class="footer-links" aria-label="Services">
         <li>IV Therapy</li>
@@ -319,10 +362,12 @@
         <li>Online Consultation</li>
         <li>Elderly Care</li>
         <li>Post-Surgery Care</li>
+        <li>Maternal Care</li>
       </ul>
       <div class="footer-contact">
         <a href="tel:+919911140711">+91 99111 40711</a>
         <a href="https://wa.me/919911140711" target="_blank" rel="noopener">WhatsApp</a>
+        <address class="footer-address">Preet Vihar, Delhi, India</address>
       </div>
     </div>
     <div class="container footer-bottom">
